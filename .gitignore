@@ -1,0 +1,21 @@
+# Gradle
+.gradle/
+build/
+app/build/
+
+# 本机 SDK 路径，绝不能提交
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# 签名与密钥
+*.jks
+*.keystore
+*.p12
+*.pepk
+keystore.properties
